@@ -43,7 +43,7 @@ class SFBulkHandler:
         # as bulk uses a slightly different format
         self.headers = {
             'Content-Type': 'application/json',
-            'X-SFDC-Session': self.session_id,
+            'Authorization': 'Bearer ' + self.session_id,
             'X-PrettyPrint': '1'
             }
 

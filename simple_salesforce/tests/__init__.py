@@ -96,7 +96,7 @@ ORGANIZATION_LIMITS_RESPONSE = {
 
 BULK_HEADERS = {
     'Content-Type': 'application/json',
-    'X-SFDC-Session': SESSION_ID,
+    'Authorization': 'Bearer ' + SESSION_ID,
     'X-PrettyPrint': '1'
 }
 
